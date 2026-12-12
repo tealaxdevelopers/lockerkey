@@ -1,8 +1,14 @@
-# Locker Toolkit
+# LockerKey
+
+[![EN](https://img.shields.io/badge/EN-English-3b82f6)](README.md)
+[![TR](https://img.shields.io/badge/TR-T%C3%BCrk%C3%A7e-e30a17)](README.tr.md)
+[![RU](https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-1f5fbf)](README.ru.md)
+
+[![Tampermonkey](https://img.shields.io/badge/Tampermonkey-userscript-f59e0b)](https://www.tampermonkey.net/)
+[![Version](https://img.shields.io/badge/version-3.1.0-3b82f6)](https://github.com/tealaxdevelopers/lockerkey)
+[![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE)
 
 A single-file Tampermonkey userscript for ad-gated link lockers: it removes blocking gates, accelerates timers, automates safe UI steps, and digs through network traffic, storage, caches and framework state to surface the destination URL.
-
-**English** · [Türkçe](readme-tr.txt) · [Русский](readme-ru.txt)
 
 ## Features
 
@@ -45,7 +51,7 @@ A single-file Tampermonkey userscript for ad-gated link lockers: it removes bloc
 ## Install
 
 1. Install Tampermonkey or Violentmonkey.
-2. Create a new script and paste `locker-toolkit.user.js`.
+2. Create a new script and paste `lockerkey.user.js`.
 3. Save and open a locker link. The HUD appears in the bottom-right corner.
 
 ## HUD

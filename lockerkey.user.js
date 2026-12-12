@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Locker Toolkit
-// @namespace    tealax.tools.locker
-// @version      3.0.0
+// @name         LockerKey
+// @namespace    tealax.tools.lockerkey
+// @version      3.1.0
 // @description  LootLabs ve benzeri kilit sayfaları: kapıyı kaldır, sayaçları hızlandır, ilerle, hedef URL'yi ağ/WS/storage/cache/global taramasıyla yakala.
 // @author       Tealax
 // @match        *://lootlabs.gg/*
@@ -1334,7 +1334,7 @@
       </style>
       <div class="panel">
         <div class="head">
-          <span class="brand"><span class="dot"></span> Locker Toolkit <span class="site">${site ? site.id : location.hostname}</span></span>
+          <span class="brand"><span class="dot"></span> LockerKey <span class="site">${site ? site.id : location.hostname}</span></span>
           <span class="chev" id="chev">▾</span>
         </div>
         <div class="body" id="body">
